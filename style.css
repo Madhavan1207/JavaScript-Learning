@@ -1,0 +1,17 @@
+/* .para{
+    color: green;
+}
+
+.newClass{
+    background-color: orange;
+} */
+
+.dark{
+    background-color: black;
+    color: white;
+}
+
+.light{
+    background-color: white;
+    color: black;
+}
